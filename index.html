@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lora Cafe | Bite Into Bliss</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="logo">LORA <span>CAFE</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>BITE INTO BLISS</h1>
+            <p>Delicious Wraps, Burgers, Pizzas & Shakes in the heart of Anna Nagar.</p>
+            <a href="#menu" class="btn-main">Explore Menu</a>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <h2 class="title">The Cafe Vibe</h2>
+        <div class="gallery-container">
+            <img src="hero 2.jpg" alt="Lora Cafe Sign">
+            <img src="exterior.jpg" alt="Cafe Interior Aquarium">
+        </div>
+    </section>
+
+    <!-- Digital Menu Section -->
+    <section id="menu" class="section grey-bg">
+        <h2 class="title">Our Menu</h2>
+        <div class="menu-grid">
+            <img src="page1.png" alt="Menu Page 1" class="menu-item">
+            <img src="page2.png" alt="Menu Page 2" class="menu-item">
+            <img src="page3.png" alt="Menu Page 3" class="menu-item">
+            <img src="page4.png" alt="Menu Page 4" class="menu-item">
+        </div>
+    </section>
+
+    <!-- WhatsApp Feedback Section -->
+    <section id="feedback" class="section">
+        <div class="feedback-card">
+            <h2>Send Feedback via WhatsApp</h2>
+            <p>Tell us about your experience!</p>
+            <form id="feedbackForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <div class="stars" id="starContainer">
+                    <i class="fa-regular fa-star" data-value="1"></i>
+                    <i class="fa-regular fa-star" data-value="2"></i>
+                    <i class="fa-regular fa-star" data-value="3"></i>
+                    <i class="fa-regular fa-star" data-value="4"></i>
+                    <i class="fa-regular fa-star" data-value="5"></i>
+                </div>
+                <textarea id="msg" placeholder="Your message..." rows="4" required></textarea>
+                <button type="button" class="btn-wa" onclick="sendWhatsapp()">
+                    <i class="fab fa-whatsapp"></i> Send to Owner
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-box">
+                <h3>Address</h3>
+                <p>Plot no:996/2, T.V.S Colony,<br>Annanagar West, Chennai - 600101</p>
+            </div>
+            <div class="footer-box">
+                <h3>Socials</h3>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com/lora_cafe_/?utm_source=ig_web_button_share_sheet" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://maps.app.goo.gl/YourMapLink" target="_blank"><i class="fas fa-map-marker-alt"></i></a>
+                </div>
+            </div>
+            <div class="footer-box">
+                <h3>Call Us</h3>
+                <p>+91 76398 54904</p>
+            </div>
+        </div>
+        <p class="cp">© 2026 Lora Cafe. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
